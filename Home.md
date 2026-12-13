@@ -1,8 +1,21 @@
-<h1><span>Dragon Kingdom: Battle of the Realms</span></h1><p><span>For Java Assignment 4, I adapted my Assignment 3 Java console game into a playable browser game. Both versions are included in this repository.</span></p><h2><span>How to play</span></h2><p><span>Choose a dragon, an elemental power, and a magic ward, then click </span><strong><span>Enter the arena</span></strong><span>. Choose Spark, Surge, or Ancient Fury each round. Stronger attacks deal more damage when they land, but are less accurate. Watch the health bars and battle journal to see how each turn played out. Use </span><strong><span>Play Again</span></strong><span> to start a fresh duel. Music is optional.</span></p><h2><span>How the two versions compare</span></h2>
-Original Java game | Browser adaptation
--- | --
-DragonKingdom.java runs setup, turns, and replay. | game.js handles player choices, turns, and the replay button.
-Dragon, power, and ward classes define stats and combat behavior. | rules.js holds the stats and resolves attacks.
-RealmDisplay.java prints menus and battle updates in the terminal. | HTML and CSS display the arena, health bars, and battle journal.
+# Dragon Kingdom: Battle of the Realms
 
-<p><span>The original Java source is in </span><code><span>original-java/Samuel_Java_3/</span></code><span>. The browser game is in </span><code><span>warsim-battle/</span></code><span>.</span></p><h2><span>Improvements after playtesting</span></h2><p><span>I added </span><strong><span>Choose your attack</span></strong><span> above the move buttons so new players know how to take their first turn. I also clarified the battle journal so a missed attack says </span><strong><span>missed</span></strong><span>, and a hit reports damage and how much the ward absorbed. I tested victory, defeat, and replay in the browser.</span></p>
+For Java Assignment 4, I adapted my Assignment 3 Java console game into a playable browser game. Both versions are included in this repository.
+
+## How to play
+
+Choose a dragon, an elemental power, and a magic ward, then click **Enter the arena**. Pick **Spark**, **Surge**, or **Ancient Fury** each round. Stronger attacks deal more damage when they land, but are less accurate.
+
+The health bars show how much health each dragon has left, and the battle journal records each turn. Click **Play Again** after a duel to start a fresh match. Use the **Music** button to turn the soundtrack on or off.
+
+## How the two versions compare
+
+- **Game flow:** `DragonKingdom.java` runs setup, turns, and replay in the console. In the browser, `game.js` handles player choices, turns, and the **Play Again** button.
+- **Combat rules:** The Java dragon, power, and ward classes define stats and combat behavior. The browser version keeps those rules in `rules.js`.
+- **Display:** `RealmDisplay.java` prints menus and battle updates in the terminal. The browser uses HTML and CSS to display the arena, health bars, and battle journal.
+
+The original Java source is in `original-java/Samuel_Java_3/`. The browser game is in `warsim-battle/`.
+
+## Improvements after playtesting
+
+I added **Choose your attack** above the move buttons so players know how to take their first turn. I also updated the battle journal to say **missed** when an attack fails and report damage and ward absorption when it lands. I tested victory, defeat, and replay in the browser.
